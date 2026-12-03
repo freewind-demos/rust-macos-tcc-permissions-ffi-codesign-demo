@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  最小的 app bundle 描述。这个文件不是可选的装饰：
+  TCC 的授权记录挂在 Bundle ID 上，没有 Info.plist 的裸二进制根本进不了隐私面板的列表。
+-->
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- 固定不变：一旦改了，TCC 会把它当成一个全新的 App，之前的授权全部作废。 -->
+    <key>CFBundleIdentifier</key>
+    <string>com.freewind-demos.tcc-permissions-demo</string>
+    <key>CFBundleName</key>
+    <string>TCC Permissions</string>
+    <key>CFBundleDisplayName</key>
+    <string>TCC Permissions</string>
+    <!-- 必须与 package-app.sh 拷进 Contents/MacOS 的文件名一致，否则系统找不到入口。 -->
+    <key>CFBundleExecutable</key>
+    <string>tcc-permissions-demo</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>0.0.1</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>14.0</string>
+    <!-- 高分屏下按 Retina 渲染，否则窗口在 Retina 屏上糊。 -->
+    <key>NSHighResolutionCapable</key>
+    <true/>
+</dict>
+</plist>
